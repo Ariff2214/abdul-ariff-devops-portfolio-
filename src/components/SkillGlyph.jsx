@@ -70,7 +70,7 @@ export default function SkillGlyph({ name }) {
         {logos.map((logo) => (
           <img
             key={logo}
-            src={`/icons/skills/${logo}.svg`}
+            src={`${import.meta.env.BASE_URL}icons/skills/${logo}.svg`}
             alt=""
             width="28"
             height="28"

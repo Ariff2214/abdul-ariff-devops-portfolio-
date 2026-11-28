@@ -26,9 +26,9 @@ export const profile = {
   linkedinLabel: 'linkedin.com/in/abdul-ariff',
   github: 'https://github.com/Ariff2214',
   githubLabel: 'github.com/Ariff2214',
-  resumePath: '/resume/S_Abdul_Ariff_Resume.docx',
+  resumePath: `${import.meta.env.BASE_URL}resume/S_Abdul_Ariff_Resume.docx`,
   resumeFileName: 'S_Abdul_Ariff_Resume.docx',
-  imagePath: '/images/profile.png',
+  imagePath: `${import.meta.env.BASE_URL}images/profile.png`,
   availability: 'Open to DevOps / Cloud internship & placement opportunities',
   summary:
     'Computer Science and Engineering student focused on DevOps and cloud engineering, with hands-on project work across Linux, AWS, Docker, Kubernetes, Terraform, Git, CI/CD, networking, and containerized application deployment. Building production-oriented projects around automated delivery, infrastructure as code, Kubernetes orchestration, observability, and GitOps. Seeking a DevOps/cloud engineering internship or placement opportunity.',
